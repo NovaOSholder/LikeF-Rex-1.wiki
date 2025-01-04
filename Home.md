@@ -8,3 +8,5 @@ Which OS does run LikeF Rex 1? LikeF Rex 1 runs FlexOS 1, you can try FlexOS 1 o
 Which architectural does run LikeF Rex 1? LikeF Rex 1 runs HD836.
 
 Is LikeF Rex 1 free alternative for Rasbperry Pi, Arduino, etc? Yup, its free alternative for other minimal PCs.
+
+If its stuck on boot, how can I fix that? You NEED to run this project on localhost (other name or IP: 127.0.0.1).
